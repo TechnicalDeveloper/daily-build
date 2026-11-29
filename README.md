@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**180 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**183 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-11-29 | Python | [Topological Sort of a DAG](tasks/2026/2026-11-29-topological-sort-2-2) |
+| 2026-11-29 | Python | [Memoization with LRU Cache](tasks/2026/2026-11-29-memoization-cache-decorator-2-2) |
+| 2026-11-29 | TypeScript | [Glob Path Matcher](tasks/2026/2026-11-29-glob-path-matcher-2-2) |
 | 2026-11-28 | TypeScript | [Rolling Hash (Rabin-Karp)](tasks/2026/2026-11-28-rolling-hash) |
 | 2026-11-28 | Python | [Chunking Helper Function](tasks/2026/2026-11-28-chunking-helper) |
 | 2026-11-28 | Python | [Backpressure-Aware Queue](tasks/2026/2026-11-28-backpressure-queue-2-2) |
