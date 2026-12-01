@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**186 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**189 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-01 | TypeScript | [Rolling Hash Implementation](tasks/2026/2026-12-01-rolling-hash-implementation-2-2) |
+| 2026-12-01 | Python | [Retry Policy with Exponential Backoff](tasks/2026/2026-12-01-retry-policy-backoff-2-2-2-2-2) |
+| 2026-12-01 | Python | [Simple Key-Value Config Parser](tasks/2026/2026-12-01-config-parser) |
 | 2026-11-30 | TypeScript | [Tiny Expression Evaluator](tasks/2026/2026-11-30-tiny-expression-evaluator-2-2-2-2-2-2-2-2-2) |
 | 2026-11-30 | Python | [Glob Pattern Matcher](tasks/2026/2026-11-30-glob-pattern-matcher) |
 | 2026-11-30 | Python | [Debounce and Throttle](tasks/2026/2026-11-30-debounce-throttle-mechanism) |
