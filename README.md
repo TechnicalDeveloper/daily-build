@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**198 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**201 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-05 | TypeScript | [LRU Cache with TTL Expiry](tasks/2026/2026-12-05-lru-cache-with-ttl-2) |
+| 2026-12-05 | Python | [List Diff Routine](tasks/2026/2026-12-05-list-diff) |
+| 2026-12-05 | Python | [Parse a simple key-value config text](tasks/2026/2026-12-05-config-parser-2) |
 | 2026-12-04 | Python | [Simple State Machine](tasks/2026/2026-12-04-simple-state-machine-2-2-2-2-2-2) |
 | 2026-12-04 | TypeScript | [Rolling Hash Implementation](tasks/2026/2026-12-04-rolling-hash-2) |
 | 2026-12-04 | Python | [Merge Intervals](tasks/2026/2026-12-04-merge-intervals-2-2-2) |
