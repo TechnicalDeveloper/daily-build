@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**201 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**204 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-06 | Python | [Simple State Machine](tasks/2026/2026-12-06-simple-state-machine-2-2-2-2-2-2-2) |
+| 2026-12-06 | TypeScript | [Retry with Backoff](tasks/2026/2026-12-06-retry-backoff-policy-2) |
+| 2026-12-06 | Python | [Batch List into Chunks](tasks/2026/2026-12-06-batch-list-chunker) |
 | 2026-12-05 | TypeScript | [LRU Cache with TTL Expiry](tasks/2026/2026-12-05-lru-cache-with-ttl-2) |
 | 2026-12-05 | Python | [List Diff Routine](tasks/2026/2026-12-05-list-diff) |
 | 2026-12-05 | Python | [Parse a simple key-value config text](tasks/2026/2026-12-05-config-parser-2) |
