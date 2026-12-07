@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**204 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**207 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-07 | Python | [Retry Policy with Backoff](tasks/2026/2026-12-07-retry-policy-with-backoff) |
+| 2026-12-07 | Python | [Normalized Levenshtein Similarity](tasks/2026/2026-12-07-levenshtein-similarity) |
+| 2026-12-07 | TypeScript | [Chunk Array Batching Helper](tasks/2026/2026-12-07-chunk-array-batching) |
 | 2026-12-06 | Python | [Simple State Machine](tasks/2026/2026-12-06-simple-state-machine-2-2-2-2-2-2-2) |
 | 2026-12-06 | TypeScript | [Retry with Backoff](tasks/2026/2026-12-06-retry-backoff-policy-2) |
 | 2026-12-06 | Python | [Batch List into Chunks](tasks/2026/2026-12-06-batch-list-chunker) |
