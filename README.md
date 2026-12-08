@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**207 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**210 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-08 | Python | [Template Interpolator](tasks/2026/2026-12-08-template-interpolator-2-2-2-2-2-2-2) |
+| 2026-12-08 | TypeScript | [Priority Queue Implementation](tasks/2026/2026-12-08-priority-queue-implementation-2) |
+| 2026-12-08 | Python | [Levenshtein Distance](tasks/2026/2026-12-08-levenshtein-distance) |
 | 2026-12-07 | Python | [Retry Policy with Backoff](tasks/2026/2026-12-07-retry-policy-with-backoff) |
 | 2026-12-07 | Python | [Normalized Levenshtein Similarity](tasks/2026/2026-12-07-levenshtein-similarity) |
 | 2026-12-07 | TypeScript | [Chunk Array Batching Helper](tasks/2026/2026-12-07-chunk-array-batching) |
