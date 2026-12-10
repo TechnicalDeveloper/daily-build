@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**213 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**216 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-10 | TypeScript | [Merge Overlapping Intervals](tasks/2026/2026-12-10-merge-overlapping-intervals-2) |
+| 2026-12-10 | Python | [Human Readable Duration Formatter](tasks/2026/2026-12-10-human-duration-format) |
+| 2026-12-10 | Python | [Backpressure-Aware Bounded Queue](tasks/2026/2026-12-10-backpressure-queue-2-2-2) |
 | 2026-12-09 | Python | [Validation Combinators](tasks/2026/2026-12-09-validation-combinators-2-2-2-2-2-2-2-2) |
 | 2026-12-09 | Python | [Dice Bigram Similarity](tasks/2026/2026-12-09-dice-bigram-similarity) |
 | 2026-12-09 | TypeScript | [Debounce with Cancel and Flush](tasks/2026/2026-12-09-debounce-with-cancel-flush) |
