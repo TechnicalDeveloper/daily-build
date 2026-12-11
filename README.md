@@ -3,10 +3,11 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**218 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**219 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-11 | Python | [Template Interpolator](tasks/2026/2026-12-11-template-interpolator-2-2-2-2-2-2-2-2) |
 | 2026-12-11 | TypeScript | [Pagination Helper](tasks/2026/2026-12-11-pagination-helper-2-2-2-2-2-2-2) |
 | 2026-12-11 | Python | [Circular Buffer Implementation](tasks/2026/2026-12-11-circular-buffer-2-2-2-2-2-2-2-2) |
 | 2026-12-10 | TypeScript | [Merge Overlapping Intervals](tasks/2026/2026-12-10-merge-overlapping-intervals-2) |
