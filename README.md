@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**222 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**225 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-13 | Python | [Priority Scheduler](tasks/2026/2026-12-13-priority-scheduler) |
+| 2026-12-13 | TypeScript | [Simple Key-Value Text Parser](tasks/2026/2026-12-13-key-value-parser-2) |
+| 2026-12-13 | Python | [Glob Path Matcher](tasks/2026/2026-12-13-glob-path-matcher-2-2-2) |
 | 2026-12-12 | Python | [Stable Sort by Multiple Keys](tasks/2026/2026-12-12-stable-multi-key-sort-2-2-2-2) |
 | 2026-12-12 | Python | [Tiny Expression Evaluator](tasks/2026/2026-12-12-expression-evaluator-2-2) |
 | 2026-12-12 | TypeScript | [Array Chunk Helper](tasks/2026/2026-12-12-array-chunk-helper-2) |
