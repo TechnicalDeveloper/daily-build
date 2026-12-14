@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**225 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**228 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-14 | Python | [Rolling Hash Implementation](tasks/2026/2026-12-14-rolling-hash-implementation-2-2-2) |
+| 2026-12-14 | TypeScript | [Debounce Function with Leading and Trailing Options](tasks/2026/2026-12-14-debounce-mechanism-2) |
+| 2026-12-14 | Python | [Bigram Jaccard Similarity](tasks/2026/2026-12-14-bigram-jaccard-similarity) |
 | 2026-12-13 | Python | [Priority Scheduler](tasks/2026/2026-12-13-priority-scheduler) |
 | 2026-12-13 | TypeScript | [Simple Key-Value Text Parser](tasks/2026/2026-12-13-key-value-parser-2) |
 | 2026-12-13 | Python | [Glob Path Matcher](tasks/2026/2026-12-13-glob-path-matcher-2-2-2) |
