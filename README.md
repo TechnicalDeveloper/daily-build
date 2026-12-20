@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**233 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**236 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-20 | TypeScript | [Stable Sort by Multiple Keys](tasks/2026/2026-12-20-stable-sort-multiple-keys-2-2-2-2) |
+| 2026-12-20 | Python | [Rolling Hash Window](tasks/2026/2026-12-20-rolling-hash-window) |
+| 2026-12-20 | Python | [LRU Cache with TTL Expiry](tasks/2026/2026-12-20-lru-cache-ttl-2-2-2) |
 | 2026-12-19 | Python | [Humanize Seconds](tasks/2026/2026-12-19-humanize-duration-helper) |
 | 2026-12-19 | TypeScript | [Diff Lines (LCS)](tasks/2026/2026-12-19-diff-lines) |
 | 2026-12-19 | Python | [Debounce Function](tasks/2026/2026-12-19-debounce-mechanism-2-2) |
