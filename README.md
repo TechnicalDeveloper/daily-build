@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**239 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**242 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-22 | Python | [Expression Evaluator](tasks/2026/2026-12-22-tiny-expression-evaluator-2-2-2-2-2-2-2-2-2-2) |
+| 2026-12-22 | TypeScript | [Merge Intervals](tasks/2026/2026-12-22-merge-intervals-2-2-2-2) |
+| 2026-12-22 | Python | [Deep Merge Nested Data](tasks/2026/2026-12-22-deep-merge-nested) |
 | 2026-12-21 | TypeScript | [Topological Sort](tasks/2026/2026-12-21-topological-sort-2-2-2) |
 | 2026-12-21 | Python | [Path Glob Matcher](tasks/2026/2026-12-21-path-glob-matcher-2-2) |
 | 2026-12-21 | Python | [Deep Merge Nested Dictionaries](tasks/2026/2026-12-21-deep-merge-nested-data-2-2-2-2-2) |
