@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**245 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**248 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-24 | TypeScript | [String Similarity with Jaccard Index](tasks/2026/2026-12-24-jaccard-string-similarity) |
+| 2026-12-24 | Python | [Glob Path Matcher](tasks/2026/2026-12-24-glob-path-matcher-2-2-2-2) |
+| 2026-12-24 | Python | [Deep Merge Nested Dictionaries](tasks/2026/2026-12-24-deep-merge-nested-data-2-2-2-2-2-2) |
 | 2026-12-23 | Python | [Token Bucket Rate Limiter](tasks/2026/2026-12-23-token-bucket-rate-limiter) |
 | 2026-12-23 | Python | [Rolling Hash with Sliding Window](tasks/2026/2026-12-23-rolling-hash-window-2) |
 | 2026-12-23 | TypeScript | [Duration Formatter](tasks/2026/2026-12-23-duration-formatter-2) |
