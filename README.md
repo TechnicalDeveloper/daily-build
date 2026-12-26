@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**251 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**254 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-26 | Python | [Simple State Machine](tasks/2026/2026-12-26-simple-state-machine-2-2-2-2-2-2-2-2) |
+| 2026-12-26 | TypeScript | [Priority Queue with Heap](tasks/2026/2026-12-26-priority-queue-2-2) |
+| 2026-12-26 | Python | [Circular Buffer](tasks/2026/2026-12-26-circular-buffer-2-2-2-2-2-2-2-2-2) |
 | 2026-12-25 | Python | [Topological Sort](tasks/2026/2026-12-25-topological-sort-2-2-2-2) |
 | 2026-12-25 | Python | [Memoization Decorator](tasks/2026/2026-12-25-memoization-cache-decorator-2-2-2) |
 | 2026-12-25 | TypeScript | [Chunk Array Helper](tasks/2026/2026-12-25-chunk-array-helper) |
