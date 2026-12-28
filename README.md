@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**257 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**260 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-28 | Python | [Validation Combinators in Python](tasks/2026/2026-12-28-validation-combinators-2-2-2-2-2-2-2-2-2) |
+| 2026-12-28 | TypeScript | [Topological Sort of a DAG](tasks/2026/2026-12-28-topological-sort-2-2-2-2-2) |
+| 2026-12-28 | Python | [Debounce Function](tasks/2026/2026-12-28-debounce-function-2-2) |
 | 2026-12-27 | TypeScript | [Stable Sort by Multiple Keys](tasks/2026/2026-12-27-stable-multi-key-sort-2-2-2-2-2) |
 | 2026-12-27 | Python | [Retry Policy with Exponential Backoff](tasks/2026/2026-12-27-retry-with-exponential-backoff) |
 | 2026-12-27 | Python | [Pagination Helper](tasks/2026/2026-12-27-pagination-helper-2-2-2-2-2-2-2-2) |
