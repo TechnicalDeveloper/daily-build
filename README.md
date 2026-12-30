@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**263 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**266 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-30 | Python | [Simple State Machine](tasks/2026/2026-12-30-simple-state-machine-2-2-2-2-2-2-2-2-2) |
+| 2026-12-30 | Python | [Merge Sorted Lists](tasks/2026/2026-12-30-merge-sorted-lists) |
+| 2026-12-30 | TypeScript | [Tiny Expression Evaluator](tasks/2026/2026-12-30-expression-evaluator-2-2-2) |
 | 2026-12-29 | Python | [Topological Sort](tasks/2026/2026-12-29-topological-sort-2-2-2-2-2-2) |
 | 2026-12-29 | Python | [Pagination Helper](tasks/2026/2026-12-29-pagination-helper-2-2-2-2-2-2-2-2-2) |
 | 2026-12-29 | TypeScript | [Chunk Array Into Batches](tasks/2026/2026-12-29-chunk-array-batches-2) |
