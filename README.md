@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**266 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**269 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2026-12-31 | TypeScript | [Simple State Machine](tasks/2026/2026-12-31-simple-state-machine-2-2-2-2-2-2-2-2-2-2) |
+| 2026-12-31 | Python | [Rolling Hash Sliding Window](tasks/2026/2026-12-31-rolling-hash-sliding-window) |
+| 2026-12-31 | Python | [Deep Merge Nested Dictionaries](tasks/2026/2026-12-31-deep-merge-nested-data-2-2-2-2-2-2-2) |
 | 2026-12-30 | Python | [Simple State Machine](tasks/2026/2026-12-30-simple-state-machine-2-2-2-2-2-2-2-2-2) |
 | 2026-12-30 | Python | [Merge Sorted Lists](tasks/2026/2026-12-30-merge-sorted-lists) |
 | 2026-12-30 | TypeScript | [Tiny Expression Evaluator](tasks/2026/2026-12-30-expression-evaluator-2-2-2) |
