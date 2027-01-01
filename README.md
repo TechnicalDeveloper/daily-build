@@ -3,10 +3,13 @@
 Self-contained programming exercises: the problem, an implementation, and tests.
 Generated nightly and committed only when the tests actually pass.
 
-**269 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
+**272 exercises.** Python (stdlib) and TypeScript (node:test), no dependencies.
 
 | Date | Language | Exercise |
 |---|---|---|
+| 2027-01-01 | TypeScript | [LRU Cache with TTL Expiry](tasks/2027/2027-01-01-lru-cache-with-ttl-2-2) |
+| 2027-01-01 | Python | [Fixed-Capacity Circular Buffer](tasks/2027/2027-01-01-circular-buffer-2-2-2-2-2-2-2-2-2-2) |
+| 2027-01-01 | Python | [Chunking Helper](tasks/2027/2027-01-01-chunking-helper-2) |
 | 2026-12-31 | TypeScript | [Simple State Machine](tasks/2026/2026-12-31-simple-state-machine-2-2-2-2-2-2-2-2-2-2) |
 | 2026-12-31 | Python | [Rolling Hash Sliding Window](tasks/2026/2026-12-31-rolling-hash-sliding-window) |
 | 2026-12-31 | Python | [Deep Merge Nested Dictionaries](tasks/2026/2026-12-31-deep-merge-nested-data-2-2-2-2-2-2-2) |
